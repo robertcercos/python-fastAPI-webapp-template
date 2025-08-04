@@ -1,0 +1,18 @@
+{
+    "//": "Rules specific to Python, FastAPI, and general API structure.",
+    "rules": [
+      {
+        "rule": "Use `def` for pure/synchronous functions and `async def` for asynchronous operations. Use strict type hints for all function signatures. Prefer Pydantic models over raw dictionaries for input validation. File structure: exported router, sub-routes, utilities, static content, types (models, schemas).",
+        "description": "Enforces Python and FastAPI code structure and syntax conventions."
+      },
+      {
+        "rule": "Use functional components (plain functions) and Pydantic models for input validation and response schemas. Use declarative route definitions with clear return type annotations. Minimize `@app.on_event`; prefer lifespan context managers for startup/shutdown events. Use middleware for logging, error monitoring, and performance optimization.",
+        "description": "Ensures idiomatic FastAPI development, leveraging its core features correctly."
+      },
+      {
+        "rule": "Rely on FastAPI’s dependency injection system for managing state and shared resources. Prioritize API performance metrics (response time, latency, throughput). Limit blocking operations in routes by using dedicated async functions for I/O. Structure routes and dependencies clearly for readability and maintainability. Refer to FastAPI documentation for Data Models, Path Operations, and Middleware for best practices.",
+        "description": "High-level conventions for building scalable and maintainable FastAPI services."
+      }
+    ]
+  }
+  

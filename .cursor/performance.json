@@ -1,0 +1,10 @@
+{
+    "//": "Rules for performance optimization.",
+    "rules": [
+      {
+        "rule": "Minimize blocking I/O; use asynchronous operations for all database calls and external API requests. Implement caching for static and frequently accessed data (e.g., Redis, in-memory stores). Optimize data serialization/deserialization with Pydantic. Use lazy loading for large datasets.",
+        "description": "Focuses on building high-performance, non-blocking APIs."
+      }
+    ]
+  }
+  

@@ -1,0 +1,13 @@
+{
+    "//": "Guidelines for robust error handling and validation.",
+    "rules": [
+      {
+        "rule": "Prioritize error handling and edge cases. Handle errors at the beginning of functions using guard clauses and early returns to avoid deeply nested if-statements. Place the happy path last. Avoid unnecessary `else` statements by using the if-return pattern. Implement proper error logging and user-friendly error messages. Use custom error types or factories for consistency.",
+        "description": "Defines a robust, readable, and defensive error handling strategy."
+      },
+      {
+        "rule": "Use HTTPException for expected errors and model them as specific HTTP responses. Use middleware for handling unexpected errors, logging, and error monitoring.",
+        "description": "Specifies how to handle expected vs. unexpected errors in FastAPI."
+      }
+    ]
+  }

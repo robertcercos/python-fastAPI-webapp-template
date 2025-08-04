@@ -1,0 +1,33 @@
+{
+    "//": "Rules for full-stack, cloud, and infrastructure concerns.",
+    "rules": [
+      {
+        "rule": "For the React frontend, use functional components with hooks. Server state management must be done with TanStack Query. For global client state, prefer Zustand for its simplicity.",
+        "description": "Ensures the use of modern React patterns and the defined frontend stack."
+      },
+      {
+        "rule": "When creating UI components, base them on the shadcn/ui philosophy. Generate the component code directly in the project, using Tailwind CSS for styling and ensuring accessibility (ARIA attributes, keyboard navigation).",
+        "description": "Maintains consistency with the chosen UI library and its design principles."
+      },
+      {
+        "rule": "When interacting with Google Cloud services, always use the official Python client libraries (e.g., 'google-cloud-storage', 'google-cloud-secret-manager').",
+        "description": "Foments the use of correct and optimized tools for GCP."
+      },
+      {
+        "rule": "For authentication with GCP APIs, prioritize Workload Identity if deploying on GKE/Cloud Run, or service account keys loaded from environment variables or Secret Manager. NEVER write credentials directly in the code.",
+        "description": "Critical security rule to prevent secret exposure."
+      },
+      {
+        "rule": "The connection to the Supabase database (Postgres) from FastAPI must be configured via environment variables (e.g., DATABASE_URL) and managed with SQLModel/SQLAlchemy.",
+        "description": "Establishes the correct and secure pattern for connecting the Python backend to Supabase."
+      },
+      {
+        "rule": "For infrastructure definition (e.g., a Cloud Run service, a GCS bucket), generate Terraform (`.tf`) code using the official Google provider.",
+        "description": "Promotes Infrastructure as Code (IaC) for cloud resource management."
+      },
+      {
+        "rule": "For containerization, always generate a multi-stage Dockerfile for FastAPI applications, optimizing the final image size and security.",
+        "description": "Ensures the creation of efficient, production-ready containers."
+      }
+    ]
+  }

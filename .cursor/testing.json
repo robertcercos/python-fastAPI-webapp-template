@@ -1,0 +1,10 @@
+{
+    "//": "Guidelines for testing.",
+    "rules": [
+      {
+        "rule": "For testing, use 'pytest' for the Python backend and 'Vitest' with 'React Testing Library' for the frontend. Tests should be clear and focus on behavior, not implementation details.",
+        "description": "Establishes the testing frameworks and philosophy for the entire stack."
+      }
+    ]
+  }
+  
